@@ -52,3 +52,23 @@ if not os.path.exists(dataset_path):
     dataset_path = "/kaggle/input/datasets/inderpsingh/testinder-software-testing-and-test-automation-posts/testinder_dataset.csv"
 if not os.path.exists(dataset_path):
     dataset_path = "testinder_dataset.csv" # Local working directory fallback
+```
+
+---
+
+## Collateral Resource Ledger
+
+Access the engineering documentation, published literature, and source code assets for this project release across the following target locations:
+
+* Public GitHub Repository: https://github.com/Inder-P-Singh/software-testing-knowledge-copilot.git
+* Technical Blog Post: https://fourth-industrial-revolution.blogspot.com/2026/07/software-testing-knowledge-copilot.html
+* Video Explainer: FREE Local Multi-Agent Pipeline for Software Testing Quality Assurance | Python MAS Demo (3 min.) https://youtu.be/Xw7A4NK9xdY
+
+## Engineering Governance And Contributions
+
+This framework is maintained under a proprietary license protecting its architectural implementation assets. For structural updates regarding custom workflow events, pipeline optimizations, or professional enablement training, please submit inquiries directly to the project lead.
+
+Lead Agentic Engineer: Inder P. Singh
+Email Contact: isingh30@gmail.com
+
+```
