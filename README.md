@@ -63,6 +63,8 @@ Access the engineering documentation, published literature, and source code asse
 * Public GitHub Repository: https://github.com/Inder-P-Singh/software-testing-knowledge-copilot.git
 * Technical Blog Post: https://fourth-industrial-revolution.blogspot.com/2026/07/software-testing-knowledge-copilot.html
 * Video Explainer: FREE Local Multi-Agent Pipeline for Software Testing Quality Assurance | Python MAS Demo (3 min.) https://youtu.be/Xw7A4NK9xdY
+* Kaggle Project Writeup: https://kaggle.com/competitions/vibecoding-agents-capstone-project/writeups/software-testing-knowledge-copilot
+* Kaggle Runnable Notebook: https://www.kaggle.com/code/inderpsingh/software-testing-knowledge-copilot-multiagent
 
 ## Engineering Governance And Contributions
 
